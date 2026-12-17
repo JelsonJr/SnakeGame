@@ -47,8 +47,10 @@ Os sprites foram desenhados no [Aseprite](https://www.aseprite.org). Os arquivos
 | --- | --- | --- |
 | `assets/sprites/snake.aseprite` | `assets/sprites/snake.png` | Cabeça, corpo, curva, cauda e fruta |
 | `assets/sprites/grass.aseprite` | `assets/sprites/grass.png` | Quatro detalhes de grama |
+| `assets/sprites/icon.aseprite` | `assets/sprites/icon.png` | Ícone usado na janela do jogo e no .exe |
 
-Cada peça tem 16 × 16 pixels no Aseprite. Exporte em **400%**, para que cada quadro tenha 64 × 64 pixels, o tamanho de uma casa do tabuleiro.
+As duas primeiras peças tem 16 × 16 pixels no Aseprite. Exporte em **400%**, para que cada quadro tenha 64 × 64 pixels, o tamanho de uma casa do tabuleiro.
+A última tem 32x32 pixels, exportada em **100%** para o ícone da janela e **400%** para o .ico dos .exe.
 
 ## Créditos
 
