@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Configuracoes do jogador, criadas pelo jogo ao salvar volume e teclas
+settings.cfg
+
+# Arquivos criados pelo Explorer do Windows
+Thumbs.db
+desktop.ini
+
+# Instaladores gerados pelo Inno Setup
+instalador/Output/
