@@ -13,6 +13,17 @@ A cobra anda pelo gramado, cresce a cada fruta e morre se bater na borda de barr
 - Teclas de movimento configuráveis, salvas em `settings.cfg`
 - Sprites em pixel art desenhados no Aseprite
 
+## Download e instalação
+
+1. Na página de [Releases](https://github.com/JelsonJr/SnakeGame/releases/latest), baixe o arquivo `SnakeGame-Setup-<versão>.exe`.
+2. Execute o instalador. Ele não pede permissão de administrador e instala o jogo na sua pasta de usuário (`%LOCALAPPDATA%\Programs\Snake Game`).
+3. Se aparecer o aviso "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador não tem assinatura digital.
+4. Abra o jogo pelo atalho no menu Iniciar ou, se você marcou essa opção na instalação, pela área de trabalho.
+
+Requisito: Windows de 64 bits.
+
+Para desinstalar, vá em **Configurações > Aplicativos > Aplicativos instalados**, procure **Snake Game** e escolha **Desinstalar**.
+
 ## Controles
 
 | Tecla | Ação |
